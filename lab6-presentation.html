@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Презентація — електронні таблиці</title>
+<link href="styles.css" rel="stylesheet"/>
+<link href="shtukatur.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<button aria-expanded="false" class="menu-btn" id="menuBtn">☰</button>
+<nav class="nav" id="mainNav">
+<a href="index.html">Головна</a>
+<a href="pro_vchytelya.html">Про вчителя</a>
+<a href="metodichka.html">Методичка</a>
+<a href="programy.html">Програми</a>
+<a href="planuvannya.html">Планування</a>
+<a href="testy.html">Тести</a>
+<details class="practice-menu"><summary>Педагогічна практика</summary><div class="practice-submenu"><a href="shtukatur.html">Методична скарбничка ЗП(ПТ)О</a><a href="informatyka-shtukatur.html">Інформатика у ЗП(ПТ)О: Штукатурник</a><a href="zfpo.html">Методична скарбничка: ЗФПО</a></div></details>
+<a href="kontakty.html">Контакти</a>
+</nav>
+</div>
+</header>
+<main><section class="section container"><h1>Електронні таблиці у штукатурних роботах</h1><p><a class="btn" href="shtukatur.html#lab6">До лабораторної №6</a> <a class="btn" href="assets/lab6-presentation.pptx">Завантажити PowerPoint</a></p><div id="deck"><article class="article slide-panel"><p class="small">Слайд 1 / 8</p><h2>Електронні таблиці у штукатурних роботах</h2><p style="font-size:clamp(20px,3vw,34px);white-space:pre-line">Розрахунок площі, потреби в суміші та вартості матеріалів</p><p>Професія «Штукатурник» • Інформатика</p></article><article class="article slide-panel" hidden=""><p class="small">Слайд 2 / 8</p><h2>Виробничий кейс</h2><p style="font-size:clamp(20px,3vw,34px);white-space:pre-line">Три стіни: 5 × 3 м; 4 × 3 м; 6 × 3 м. Прорізи: 2; 1,5; 1,5 м².</p><p>Знайдіть чисту площу, масу суміші, кількість мішків і вартість.</p></article><article class="article slide-panel" hidden=""><p class="small">Слайд 3 / 8</p><h2>Від обміру до чистої площі</h2><p style="font-size:clamp(20px,3vw,34px);white-space:pre-line">Довжина × висота → загальна площа → відняти прорізи</p><p>Стіна 1: 5 × 3 − 2 = 13 м².</p></article><article class="article slide-panel" hidden=""><p class="small">Слайд 4 / 8</p><h2>Формули в Excel</h2><p style="font-size:clamp(20px,3vw,34px);white-space:pre-line">E5 = B5*C5-D5     •     G5 = E5*F5</p><p>Скопіюйте формули до рядка 7. SUM підсумовує діапазон.</p></article><article class="article slide-panel" hidden=""><p class="small">Слайд 5 / 8</p><h2>Запас матеріалу</h2><p style="font-size:clamp(20px,3vw,34px);white-space:pre-line">400 кг × (1 + 10%) = 440 кг</p><p>I5 = G5*(1+H5). Відсотки вводьте як 10%, а не 10.</p></article><article class="article slide-panel" hidden=""><p class="small">Слайд 6 / 8</p><h2>Закупівля цілих мішків</h2><p style="font-size:clamp(20px,3vw,34px);white-space:pre-line">440 ÷ 25 = 17,6 → 18 мішків → 4320 грн</p><p>B11 = ROUNDUP(I8/B9,0); B12 = B11*B10.</p></article><article class="article slide-panel" hidden=""><p class="small">Слайд 7 / 8</p><h2>Порівняння сценаріїв</h2><p style="font-size:clamp(20px,3vw,34px);white-space:pre-line">10% запасу: 18 мішків, 4320 грн
+15% запасу: 19 мішків, 4560 грн</p><p>Додаткові витрати: 240 грн. Норма й запас у прикладі умовні.</p></article><article class="article slide-panel" hidden=""><p class="small">Слайд 8 / 8</p><h2>Самоперевірка</h2><p style="font-size:clamp(20px,3vw,34px);white-space:pre-line">40 м² → 400 кг → 440 кг → 18 мішків → 4320 грн</p><p>Перевірте одиниці, формули, округлення та джерело норми витрат.</p></article></div><p><button class="btn" id="prev">Назад</button> <button class="btn" id="next">Далі</button></p><script>let n=0;const slides=[...document.querySelectorAll(".slide-panel")];function show(){slides.forEach((s,i)=>s.hidden=i!==n);document.querySelector("#prev").disabled=n===0;document.querySelector("#next").disabled=n===slides.length-1}document.querySelector("#prev").onclick=()=>{n--;show()};document.querySelector("#next").onclick=()=>{n++;show()};show();</script></section></main>
+<footer class="site-footer">
+<div class="container">
+<p>
+                      Email: <a href="mailto:oleksandradamovskij@gmail.com">oleksandradamovskij@gmail.com</a><br/>
+                      Telegram: <a href="https://t.me/Sashechkayouvelir" rel="noopener" target="_blank">@Sashechkayouvelir</a><br/>
+                      Instagram: <a href="https://www.instagram.com/syhostoy_aggr" rel="noopener" target="_blank">syhostoy_aggr</a>
+</p>
+</div>
+</footer>
+<script src="script.js"></script>
+<script src="assets/qr-local.js"></script>
+<script src="shtukatur.js"></script>
+</body>
+</html>

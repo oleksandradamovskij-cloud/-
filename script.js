@@ -24,3 +24,6 @@ function gradeQuiz(answers) {
   answers.forEach(a => { if (a()) correct++; });
   return correct;
 }
+
+document.addEventListener('click',function(e){document.querySelectorAll('.practice-menu[open]').forEach(function(m){if(!m.contains(e.target))m.open=false;});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.practice-menu[open]').forEach(function(m){m.open=false;m.querySelector('summary').focus();});});
